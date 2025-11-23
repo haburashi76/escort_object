@@ -1,0 +1,8 @@
+name: escort_object
+version: '1.0.0'
+main: io.github.haburashi76.escort_object.EscortObjectPlugin
+api-version: '1.21'
+commands:
+  escort:
+  attack:
+  defence:
